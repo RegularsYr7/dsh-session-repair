@@ -30,7 +30,7 @@ import { ToolArgsError, defineTool } from '@deepseek-ai/dsh-tools'
 const nodeRequire = createRequire(import.meta.url)
 
 /** Cordis 插件名（与包名一致，见 cordis.patch.yml；entry id 是树内标识，name 才是模块说明符）。 */
-export const name = '@yanyuovo/dsh-session-repair'
+export const name = '@rainybox/dsh-session-repair'
 
 /** 依赖的宿主服务。 */
 export const inject = ['tools']
