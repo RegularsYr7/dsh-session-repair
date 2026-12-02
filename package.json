@@ -1,0 +1,55 @@
+{
+  "name": "dsh-session-repair",
+  "version": "0.1.0",
+  "description": "Diagnose and safely repair a corrupted DSH session log: raw zstd/JSONL validation, tool-call ID repair, a single-slot pre-repair backup with rollback, and an audit trail.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "src",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "session",
+    "repair",
+    "diagnose",
+    "zstd",
+    "jsonl"
+  ],
+  "license": "MIT",
+  "author": {
+    "name": "Rainy",
+    "url": "https://github.com/RegularsYr7"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RegularsYr7/dsh-session-repair.git"
+  },
+  "homepage": "https://github.com/RegularsYr7/dsh-session-repair#readme",
+  "bugs": {
+    "url": "https://github.com/RegularsYr7/dsh-session-repair/issues"
+  },
+  "engines": {
+    "dsh": ">=0.2.2-rc.1 <0.3.0-0",
+    "node": ">=22.12.0"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.1.0",
+    "@deepseek-ai/dsh-tools": ">=0.2.2-rc.1 <0.3.0-0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

@@ -1,0 +1,4 @@
+# dsh-session-repair 的宿主加载补丁：把包本身作为一层插进 profile 层栈。
+- insert:
+    - id: dsh-session-repair
+      name: 'dsh-session-repair'
