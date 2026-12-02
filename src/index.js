@@ -29,8 +29,8 @@ import { ToolArgsError, defineTool } from '@deepseek-ai/dsh-tools'
 /** 同步 require（ESM 里给兜底 CLI 用）。 */
 const nodeRequire = createRequire(import.meta.url)
 
-/** Cordis 插件名。 */
-export const name = 'dsh-session-repair'
+/** Cordis 插件名（与包名一致，见 cordis.patch.yml；entry id 是树内标识，name 才是模块说明符）。 */
+export const name = '@yanyu/dsh-session-repair'
 
 /** 依赖的宿主服务。 */
 export const inject = ['tools']

@@ -1,5 +1,5 @@
 {
-  "name": "dsh-session-repair",
+  "name": "@yanyu/dsh-session-repair",
   "version": "0.1.0",
   "description": "Diagnose and safely repair a corrupted DSH session log: raw zstd/JSONL validation, tool-call ID repair, a single-slot pre-repair backup with rollback, and an audit trail.",
   "type": "module",
