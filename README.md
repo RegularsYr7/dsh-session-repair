@@ -11,9 +11,11 @@ from the single-slot backup).
 
 ## Install
 
-Not on npm yet — install straight from source:
+Install from npm, or straight from source:
 
 ```sh
+npm i @rainybox/dsh-session-repair
+# or from source:
 git clone https://github.com/RegularsYr7/dsh-session-repair.git
 cd dsh-session-repair
 dsh plugin --profile desktop add link:$PWD
