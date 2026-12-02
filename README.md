@@ -1,4 +1,4 @@
-# @yanyu/dsh-session-repair
+# @yanyuovo/dsh-session-repair
 
 Diagnose and safely repair a corrupted DSH session log. A DSH session log is a zstd-compressed
 JSONL file (`session.v4.jsonl.zstd`): one header line plus one event per line. Truncated writes,
@@ -19,9 +19,9 @@ cd dsh-session-repair
 dsh plugin --profile desktop add link:$PWD
 ```
 
-or add `"@yanyu/dsh-session-repair": "link:/absolute/path/to/dsh-session-repair"` to the dependencies of
+or add `"@yanyuovo/dsh-session-repair": "link:/absolute/path/to/dsh-session-repair"` to the dependencies of
 `~/.dsh/profiles/desktop/package.json` (keep `link:`, not `file:` — `file:` is copied into a
-frozen snapshot and later edits stop taking effect), add `@yanyu/dsh-session-repair` to `dsh.profile.bundles`,
+frozen snapshot and later edits stop taking effect), add `@yanyuovo/dsh-session-repair` to `dsh.profile.bundles`,
 then `pnpm install` and restart DSH. Client modules are only scanned when the registry is
 constructed, so a new `dsh.client` declaration never appears on a hot reload.
 
@@ -40,9 +40,9 @@ The full behaviour reference (issue codes, repair rules, backup layout) follows 
 
 ---
 
-# @yanyu/dsh-session-repair
+# @yanyuovo/dsh-session-repair
 
-诊断并安全修复损坏的 DSH 会话历史。对应本地开发版 `@yanyu/dsh-session-repair` v0.1.0 声明的四项能力：**raw zstd/JSONL 校验**、**tool-call ID 修复**、**单槽 pre-repair 备份与恢复**、**审计记录**，并把它做成 harness 侧可调用的工具 `session_repair`。
+诊断并安全修复损坏的 DSH 会话历史。对应本地开发版 `@yanyuovo/dsh-session-repair` v0.1.0 声明的四项能力：**raw zstd/JSONL 校验**、**tool-call ID 修复**、**单槽 pre-repair 备份与恢复**、**审计记录**，并把它做成 harness 侧可调用的工具 `session_repair`。
 
 ## 会话日志长什么样
 
@@ -102,8 +102,8 @@ DSH_HOME=/tmp/dsh-repair-test node harness.mjs ../dsh-session-repair --call sess
 
 ```yaml
 - insert:
-    - id: '@yanyu/dsh-session-repair'
-      name: '@yanyu/dsh-session-repair'
+    - id: '@yanyuovo/dsh-session-repair'
+      name: '@yanyuovo/dsh-session-repair'
 ```
 
 把包名加进 `~/.dsh/profiles/desktop/package.json` 的 `dsh.profile.bundles`，重启 DSH 生效。

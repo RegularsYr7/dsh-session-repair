@@ -1,4 +1,4 @@
-# @yanyu/dsh-session-repair 的宿主加载补丁：把包本身作为一层插进 profile 层栈。
+# @yanyuovo/dsh-session-repair 的宿主加载补丁：把包本身作为一层插进 profile 层栈。
 - insert:
-    - id: '@yanyu/dsh-session-repair'
-      name: '@yanyu/dsh-session-repair'
+    - id: '@yanyuovo/dsh-session-repair'
+      name: '@yanyuovo/dsh-session-repair'
